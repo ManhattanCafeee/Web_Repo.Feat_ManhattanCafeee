@@ -1,9 +1,11 @@
 # Web_Repo.Feat_ManhattanCafeee
-a template monorepo with CI/CD flows and more
+
+A template monorepo build with nuxt framework and go backend comes with CI/CD flows and alova, swagger for go toolchains to help your Agent coding
+
 ## Repository Structure (Three Independent Build Units)
 
 | Directory | Description |
-|---|---|
+| --- | --- |
 | `backend/` | Go 1.25 monolith (Fiber v3 + GORM/MySQL + Redis + cron), module `github.com/ManhattanCafeee/Web_Repo.Feat_ManhattanCafeee` |
 | `frontend/` | pnpm workspace: Nuxt 4 SPA admin dashboard (`apps/admin`) + alova-generated SDK (`packages/apisdk`) |
 | `uniapp/web-repo-feat-manhattan-cafeee/` | Standalone pnpm 9 uni-app mobile skeleton (WeChat Mini Program / H5 / App; Sign In + Dashboard + Profile) |
@@ -26,9 +28,11 @@ go run main.go                    # listen on :8000
 cd frontend && pnpm install && pnpm dev
 ```
 
-# 4. Mobile client (H5 development; pnpm dev wx for WeChat Mini Program)
+## 4. Mobile client (H5 development; pnpm dev wx for WeChat Mini Program)
+
 cd uniapp/web-repo-feat-manhattan-cafeee && pnpm install && pnpm dev
-```
+
+```bash
 
 > Production deployment: after setting `debug = false` in `conf.toml`, startup rejects example placeholder configs (`checkPlaceholders`); all real secrets must be filled in.
 
